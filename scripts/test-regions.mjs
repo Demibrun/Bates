@@ -24,14 +24,7 @@ for (const [region, currency, name] of [['CA','CAD','Canada'],['AU','AUD','Austr
 click({card:'Steam'});
 input('value','100');
 click({action:'continue'});
-assert.match(app.innerHTML,/Europe \(EUR\)/);
-assert.match(app.innerHTML,/100 EUR/);
-click({action:'confirm-trade'});
-const saved=JSON.parse(stored.get('bates-demo-v2'));
-assert.equal(saved.transactions[0].region,'EU');
-assert.equal(saved.transactions[0].rate,1341);
-assert.equal(saved.transactions[0].amount,134100);
-click({nav:'activity'});
-assert.match(app.innerHTML,/100 EUR/);
-assert.match(app.innerHTML,/Europe \(EUR\)/);
-console.log('Region flows passed: catalogue filtering, currencies, estimates, confirmation, and history.');
+assert.match(app.innerHTML,/Ask about this rate/);
+assert.match(app.innerHTML,/payout-unit confirmation/);
+assert.equal(stored.size,0);
+console.log('Region flows passed: catalogue filtering, currencies, and unconfirmed quotes remain blocked.');
