@@ -1,4 +1,4 @@
-﻿name: Build and security checks
+name: Build and security checks
 on:
   push:
   pull_request:
@@ -16,6 +16,8 @@ jobs:
           cache: npm
       - name: Install locked dependencies
         run: npm ci
+      - name: Validate Vercel configuration
+        run: npm run check:vercel
       - name: Audit dependencies
         run: npm audit --audit-level=high
       - name: Build and verify deployment output

@@ -1,1 +1,17 @@
-﻿{"name":"bates-demo","version":"1.0.0","private":true,"engines":{"node":">=20"},"scripts":{"build":"tsc -p tsconfig.json && node scripts/copy-assets.mjs && node scripts/verify-build.mjs","start":"npm run build && node scripts/serve.mjs","serve":"node scripts/serve.mjs"},"devDependencies":{"typescript":"^5.8.3"}}
+{
+    "name":  "bates-demo",
+    "version":  "1.0.0",
+    "private":  true,
+    "engines":  {
+                    "node":  "\u003e=20"
+                },
+    "scripts":  {
+                    "build":  "tsc -p tsconfig.json \u0026\u0026 node scripts/copy-assets.mjs \u0026\u0026 node scripts/verify-build.mjs",
+                    "start":  "npm run build \u0026\u0026 node scripts/serve.mjs",
+                    "serve":  "node scripts/serve.mjs",
+                    "check:vercel":  "node scripts/verify-vercel.mjs"
+                },
+    "devDependencies":  {
+                            "typescript":  "^5.8.3"
+                        }
+}
