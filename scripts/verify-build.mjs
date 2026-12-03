@@ -2,6 +2,7 @@
 import { join } from 'node:path';
 
 const required = ['index.html', 'app.js', 'base.css', 'refresh.css', 'logo.png', 'wordmark.png'];
+for (const region of ['us', 'ca', 'au', 'eu', 'gb', 'nz', 'ch']) required.push(`flags/${region}.svg`);
 const source = readFileSync('src/app.ts', 'utf8');
 const slugBlock = source.match(/const slugs:[\s\S]*?=\s*\{([^}]+)\}/)?.[1];
 if (!slugBlock) throw new Error('Could not find the gift-card image list');

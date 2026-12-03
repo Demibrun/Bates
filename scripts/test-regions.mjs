@@ -17,6 +17,7 @@ for (const [region, currency, name] of [['CA','CAD','Canada'],['AU','AUD','Austr
   click({region});
   assert.match(app.innerHTML,new RegExp(`Card value \\(${currency}\\)`));
   assert.match(app.innerHTML,new RegExp(`data-region="${region}" class="region-option active"`));
+  assert.match(app.innerHTML,new RegExp(`src="flags/${region.toLowerCase()}\\.svg"`));
   assert.match(app.innerHTML,new RegExp(name));
   assert.doesNotMatch(app.innerHTML,/data-name="hulu"/);
 }

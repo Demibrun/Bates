@@ -36,3 +36,5 @@ html{min-width:0;scroll-behavior:smooth}body{min-width:0;overflow-x:hidden}butto
 /* Card trading conditions */
 .card-notes:empty{display:none}.card-notes{margin:14px 0;padding:14px;background:#f8faf5;border:1px solid #e7eee3;border-radius:12px;color:#526b58;font-size:13px;line-height:1.5}.card-notes strong{color:#254d32;font-size:13px}.card-notes ul{padding-left:18px;margin:7px 0 0}.card-notes li+li{margin-top:5px}.review-notes{margin-top:16px}.region-options{grid-template-columns:repeat(auto-fit,minmax(145px,1fr))}.estimate #rate{text-align:right;max-width:55%;line-height:1.4}.calculator .field .footnote{display:block;margin-top:7px}
 @media(max-width:600px){.region-options{grid-template-columns:repeat(2,minmax(0,1fr))}.card-notes{font-size:12px}.estimate #rate{font-size:11px}}
+/* Locally hosted region flags */
+.region-flag{display:block;width:36px;height:27px;object-fit:cover;border-radius:5px;box-shadow:0 0 0 1px #163c2920;flex:none}.region-option strong{min-width:0}.region-option:focus-visible{outline:3px solid #8dbf69;outline-offset:3px}@media(max-width:600px){.region-flag{width:32px;height:24px;border-radius:4px}}
