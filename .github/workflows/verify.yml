@@ -22,3 +22,9 @@ jobs:
         run: npm audit --audit-level=high
       - name: Build and verify deployment output
         run: npm run build
+      - name: Verify demo crypto trades
+        run: node scripts/test-crypto.mjs
+      - name: Verify gift-card region flows
+        run: node scripts/test-regions.mjs
+      - name: Verify gift-card rate rules
+        run: node scripts/test-rates.mjs
